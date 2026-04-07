@@ -1,0 +1,128 @@
+/*.main{
+	width: 80%;
+	position: absolute;
+	left: 10%;
+	top: 0;
+	background: #26355D;
+}
+*/
+body{
+	background: #26355D;
+	box-sizing: border-box;
+}
+
+#style_btn{
+	position: absolute;
+	right: 5px;
+	height: 25px;
+	width: 60px;
+	border-radius: 0%;
+	
+}
+
+.nav{
+	display: flex;
+	background: #7C00FE;
+	width: 40%;
+	margin-left: 30%;
+	margin-right: 30%;
+	border-radius: 50px;
+}
+
+.nav a{
+/*	border: 2px solid;*/
+	padding: 10px;
+	width: 20%;
+	text-align: center;
+	text-decoration: none;
+	font-family: "Open sans", sans-serif;
+	font-size: 17px;
+	color: #F3F8FF;
+}
+
+
+
+.menu_home{
+/*	background: red;*/
+	border-top-left-radius: 25px;
+	border-bottom-left-radius: 25px;
+}
+
+.menu_home:hover{
+	color: #7C00FE;
+	background: #F3F8FF;
+}
+
+.menu_center:hover{
+	color: #7C00FE;
+	background: #F3F8FF;
+}
+
+.menu_contacts{
+/*	background: red;*/
+	border-top-right-radius: 25px;
+	border-bottom-right-radius: 25px;
+}
+
+.menu_contacts:hover{
+	color: #7C00FE;
+	background: #F3F8FF;
+}
+
+#first_header{
+	font-family: "Open Sans", sans-serif;
+	margin-left: 0.9%;
+	margin-right: 2.7%;
+	border-bottom: 2px solid #7C00FE;
+	text-transform: uppercase;
+	padding-bottom: 20px;
+	color: #F3F8FF;
+}
+
+.f_page_photoes {
+	width: 22.5%;
+	margin: 0.9%;
+	border: 2px solid #7C00FE;
+	border-radius: 10px;
+	transition: transform 0.5s;
+
+}
+
+.f_page_photoes:hover{
+	transform: scale(1.2);
+}
+
+P {
+	font-family: "Open Sans", sans-serif;
+	margin-left: 0.9%;
+	border-left: 5px solid #7C00FE;
+	padding: 10px;
+	color: #F3F8FF;
+	width: 97.5%;
+	font-size: 20px;
+}
+
+.story_head{
+	font-family: "Open sans", sans-serif;
+	margin: 0 0 0 0.9%;
+	color: #F3F8FF;
+}
+
+hr {
+    overflow: visible;
+    padding: 0;
+    border: none;
+    border-top: medium double #F3F8FF;
+    color: #F3F8FF;
+    text-align: center;
+    margin-left: 0.9%;
+}
+hr:after {
+    content: "§";
+    display: inline-block;
+    position: relative;
+    top: -0.7em;
+    font-size: 1.5em;
+    padding: 0 0.25em;
+    background: #26355D;
+}
